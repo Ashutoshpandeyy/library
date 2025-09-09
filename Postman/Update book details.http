@@ -1,0 +1,12 @@
+PUT /api/books/1 HTTP/1.1
+Host: localhost:8080
+Content-Type: application/json
+Accept: application/json
+
+{
+  "title": "Clean Code (2nd Edition)",
+  "author": "Robert C. Martin",
+  "isbn": "9780132350884",
+  "publicationDate": "2009-01-01",
+  "category": "NON_FICTION"
+}
